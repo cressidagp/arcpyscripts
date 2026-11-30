@@ -30,7 +30,7 @@ NPC_VERNA_FURLBROW = 238
 
 VERNA_FURLBROW_STATE = {}
 
-def FernaFurlbrow_onAIUpdate( unit, event ):
+def VernaFurlbrow_onAIUpdate( unit, event ):
     guid = unit.getGUID()
 
     if guid not in VERNA_FURLBROW_STATE:
@@ -49,9 +49,9 @@ def FernaFurlbrow_onAIUpdate( unit, event ):
 
     unit.ModifyAIUpdateEvent( (Math.randomUInt( 180 ) + 150) * 1000 )
 
-def FernaFurlbrow_onLoad( unit, event ):
+def VernaFurlbrow_onLoad( unit, event ):
 
     unit.RegisterAIUpdateEvent( Math.randomUInt( 15 ) * 1000 )
 
-arcemu.RegisterUnitEvent( NPC_VERNA_FURLBROW, arcemu.CREATURE_EVENT_ON_LOAD, FernaFurlbrow_onLoad )
-arcemu.RegisterUnitEvent( NPC_VERNA_FURLBROW, arcemu.CREATURE_EVENT_ON_AIUPDATE, FernaFurlbrow_onAIUpdate )
+arcemu.RegisterUnitEvent( NPC_VERNA_FURLBROW, arcemu.CREATURE_EVENT_ON_LOAD, VernaFurlbrow_onLoad )
+arcemu.RegisterUnitEvent( NPC_VERNA_FURLBROW, arcemu.CREATURE_EVENT_ON_AIUPDATE, VernaFurlbrow_onAIUpdate )
